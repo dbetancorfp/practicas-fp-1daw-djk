@@ -13,6 +13,6 @@
     - [UT2-A1 - Ficha comparada de THD - Sesión 3](practicas/ut2-tecnologias-habilitadoras-digitales-thd/ut2-a1-sesion-3-ficha-comparada-de-thd.md) · [Descargar PDF](practicas/ut2-tecnologias-habilitadoras-digitales-thd/ut2-a1-sesion-3-ficha-comparada-de-thd.pdf)
     - [UT2-A2 - Realidad Aumentada para la identificación de componentes de hardware](practicas/ut2-tecnologias-habilitadoras-digitales-thd/ut2-a2-guia-ra-motherboard.md) · [Descargar PDF](practicas/ut2-tecnologias-habilitadoras-digitales-thd/ut2-a2-guia-ra-motherboard.pdf)
 
-??? abstract "UT3 - Cloud Computing · 4 actividades"
+??? abstract "UT3 - Cloud Computing · 1 actividad"
 
-	- [UT3 - A1 - Rally de estaciones - Niveles y funciones](/practicas/ut3-cloud-computing/ut03-a1-rally-de-estaciones-niveles-y-funciones.md)· [Descargar PDF](/practicas/ut3-cloud-computing/ut03-a1-rally-de-estaciones-niveles-y-funciones.pdf)
+	- [UT3 - A1 - Rally de estaciones - Niveles y funciones](practicas/ut3-cloud-computing/ut03-a1-rally-de-estaciones-niveles-y-funciones.md)· [Descargar PDF](practicas/ut3-cloud-computing/ut03-a1-rally-de-estaciones-niveles-y-funciones.pdf)
